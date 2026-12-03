@@ -29,7 +29,7 @@ There is no password to phish or leak. The user's DID private key is created in 
 
 New to the flow? Read [How it works](docs/how-it-works.md), a walkthrough with a sequence diagram.
 
-> Enterprise Project 3 of the Zaalima Development Pvt. Ltd. internship program.
+> Designed and built end to end by [Vignesh Yadala](https://vigneshyadala.github.io/portfolio/). Released under the [MIT License](LICENSE).
 
 ## ✨ Features
 
@@ -313,14 +313,15 @@ Feature branches (`feat/...`, `docs/...`, `fix/...`) merged into `main` with `--
 | | |
 |---|---|
 | **Name** | Vignesh Yadala |
-| **Role** | Designed and built end to end (Enterprise Project 3, Zaalima Development Pvt. Ltd. internship program) |
+| **Role** | Designed and built end to end |
 | **GitHub** | [@Vigneshyadala](https://github.com/Vigneshyadala) |
 | **Portfolio** | [vigneshyadala.github.io/portfolio](https://vigneshyadala.github.io/portfolio/) |
+| **License** | [MIT](LICENSE), © 2026 Vignesh Yadala |
 
 <div align="center">
 
 Built with Python, FastAPI, WebAuthn and Docker.
 
-<sub>© Vignesh Yadala 2026</sub>
+<sub>© 2026 Vignesh Yadala · MIT License</sub>
 
 </div>
